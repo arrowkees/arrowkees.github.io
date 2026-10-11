@@ -1,6 +1,6 @@
 # Privacy Policy - Arrowkees
 
-Last updated: May 2026
+Last updated: October 2026
 
 ## Information We Collect
 Arrowkees does not collect any personal information.
@@ -19,7 +19,9 @@ We do not share any user data with third parties.
 
 ## Open Source Components
 This app uses the following open-source dictionary data:
-- **JMdict** - Japanese dictionary (CC BY-SA 4.0)
+- **JMdict / JMnedict / KANJIDIC2** - Japanese dictionary, names and kanji (CC BY-SA 4.0)
+- **Mozc** - Japanese dictionary and symbol data (BSD-3-Clause / IPAdic)
+- **akaza** - Japanese conversion model and dictionary (MIT)
 - **SCOWL** - English word list (MIT-like license)
 
 For full license details, see [LICENSES.md](LICENSES.md).
@@ -32,7 +34,7 @@ arrowkees@gmail.com
 
 # プライバシーポリシー - Arrowkees
 
-最終更新日: 2026年5月
+最終更新日: 2026年10月
 
 ## 収集する情報
 Arrowkeesは、ユーザーの個人情報を収集しません。
@@ -51,7 +53,9 @@ Arrowkeesは、ユーザーの個人情報を収集しません。
 
 ## オープンソースコンポーネント
 このアプリは以下のオープンソース辞書データを使用しています：
-- **JMdict** - 日本語辞書 (CC BY-SA 4.0)
+- **JMdict / JMnedict / KANJIDIC2** - 日本語辞書・人名・漢字 (CC BY-SA 4.0)
+- **Mozc** - 日本語辞書・記号データ (BSD-3-Clause / IPAdic)
+- **akaza** - 日本語変換モデル・辞書 (MIT)
 - **SCOWL** - 英単語リスト (MIT風ライセンス)
 
 詳しいライセンス情報は[LICENSES.md](LICENSES.md)をご覧ください。

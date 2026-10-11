@@ -9,7 +9,7 @@
 - **QWERTY** - Standard English keyboard
 - **Swipe Input** - English swipe typing support
 - **Shortcuts** - ⌘+C, ⌘+V, ⌘+Z support
-- **249,000+ Japanese words** - Large Japanese dictionary
+- **290,000+ Japanese words** - Large Japanese dictionary (JMdict / JMnedict / KANJIDIC2, Mozc, akaza — see [Licenses](LICENSES.md))
 - **100,000+ English words** - Comprehensive English dictionary (SCOWL)
 
 ## Support / サポート
@@ -24,7 +24,7 @@ For questions or feedback, contact us at:
 
 ## Download
 
-Available on the App Store (Coming Soon)
+[Download on the App Store](https://apps.apple.com/jp/app/arrowkees-%E3%82%A2%E3%83%AD%E3%83%BC%E3%82%AD%E3%83%BC%E3%82%BA/id6756839798)
 
 ---
 
