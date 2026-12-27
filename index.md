@@ -9,6 +9,8 @@
 - **QWERTY** - Standard English keyboard
 - **Swipe Input** - English swipe typing support
 - **Shortcuts** - ⌘+C, ⌘+V, ⌘+Z support
+- **Theme Colors** - Customizable colors, gradients & patterns
+- **Adjustable Size** - Resize the keyboard to fit your hands
 - **290,000+ Japanese words** - Large Japanese dictionary (JMdict / JMnedict / KANJIDIC2, Mozc, akaza — see [Licenses](LICENSES.md))
 - **100,000+ English words** - Comprehensive English dictionary (SCOWL)
 

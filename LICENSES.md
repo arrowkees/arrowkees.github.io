@@ -10,7 +10,7 @@ This application uses the JMdict, JMnedict and KANJIDIC2 dictionary files. These
 - JMdict: https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project
 - JMnedict: https://www.edrdg.org/enamdict/enamdict_doc.html
 - KANJIDIC2: https://www.edrdg.org/wiki/index.php/KANJIDIC_Project
-- Version used: 2026-09-28 (via jmdict-simplified 3.6.2)
+- Version used: 2026-12-15 (via jmdict-simplified 3.6.2)
 
 Changes: reading and word pairs were extracted from these files, combined with the other sources listed below, and reordered. The resulting dictionary data is distributed under CC BY-SA 4.0. Arrowkees does not claim copyright over this data.
 
